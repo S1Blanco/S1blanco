@@ -1,0 +1,7 @@
+# Datos financieros privados — nunca subir a GitHub.
+# Se ignora todo lo de data/ EXCEPTO el README que explica la carpeta.
+data/*
+!data/README.md
+
+# macOS
+.DS_Store
